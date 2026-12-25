@@ -1,0 +1,43 @@
+.header { position: fixed; inset: 0 0 auto; z-index: 50; background: var(--bg); }
+
+.inner {
+  max-width: 1200px;
+  height: 80px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo { font-size: 1.35rem; font-weight: 800; }
+.logo span { color: var(--blue); }
+
+.nav { display: flex; gap: 36px; font-weight: 500; }
+.nav a { padding: 8px 0; border-bottom: 3px solid transparent; }
+.nav a:hover { border-color: var(--yellow); }
+
+.toggle {
+  display: none;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 600;
+  padding: 6px 16px;
+}
+
+@media (max-width: 768px) {
+  .toggle { display: block; }
+  .nav {
+    display: none;
+    position: absolute;
+    inset: 80px 0 auto;
+    flex-direction: column;
+    gap: 8px;
+    padding: 16px 24px 24px;
+    background: var(--bg);
+  }
+  .open { display: flex; }
+}

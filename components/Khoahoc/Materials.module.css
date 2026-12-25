@@ -1,0 +1,7 @@
+.section { background: var(--soft); padding: 96px 24px; }
+.inner { max-width: 1152px; margin: 0 auto; }
+.inner h2 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.25; margin-bottom: 40px; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.item { background: var(--bg); border-radius: 20px; padding: 28px; }
+.item p { color: var(--muted); margin-top: 8px; }
+@media (max-width: 768px) { .grid { grid-template-columns: 1fr; } }

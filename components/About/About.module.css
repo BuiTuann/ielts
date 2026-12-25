@@ -1,0 +1,39 @@
+.hero { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; padding: 144px max(24px, calc(50% - 576px)) 80px; background: var(--blue); color: #FFFFFF; }
+.hero h1 { font-size: clamp(2.5rem, 5.5vw, 4.5rem); line-height: 1.25; }
+.hero p { margin-top: 16px; font-size: 1.25rem; }
+
+.collage { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.collage img { width: 100%; height: 100%; aspect-ratio: 4 / 3; object-fit: cover; border: 6px solid #FFFFFF; border-radius: 20px; }
+.collage img:first-child { grid-column: 1 / -1; aspect-ratio: 16 / 9; transform: rotate(-2deg); }
+.collage img:last-child { transform: rotate(3deg); }
+
+.marquee { overflow: hidden; background: var(--yellow); padding: 24px 0; }
+.track { display: flex; width: max-content; }
+.track img { width: 320px; height: 220px; object-fit: cover; border-radius: 16px; margin-right: 24px; }
+
+.section { max-width: 1152px; margin: 0 auto; padding: 88px 24px 0; }
+.section:last-child { padding-bottom: 96px; }
+.section h2 { font-size: clamp(2rem, 4vw, 2.75rem); line-height: 1.25; margin-bottom: 32px; }
+
+.video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 24px; }
+
+.four { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.card { overflow: hidden; border-radius: 20px; background: var(--soft); padding-bottom: 20px; }
+.card img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; margin-bottom: 16px; transition: transform 0.4s; }
+.card:hover img { transform: scale(1.08); }
+.card strong, .card p { position: relative; display: block; padding: 0 18px; }
+.card strong { font-size: 1.35rem; }
+
+.beliefs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.beliefs div { padding: 32px; border-radius: 24px; background: var(--blue); color: #FFFFFF; }
+.beliefs div:nth-child(2) { background: var(--yellow); color: var(--ink); }
+.beliefs div:nth-child(3) { background: var(--ink); }
+
+.ceo { display: grid; grid-template-columns: 1fr 1.3fr; gap: 48px; align-items: center; }
+.ceo img { width: 100%; border-radius: 24px; box-shadow: -20px 20px 0 var(--yellow); }
+.ceo blockquote { margin-top: 24px; font-size: 1.75rem; font-weight: 800; color: var(--blue); }
+
+@media (max-width: 900px) {
+  .hero, .ceo, .beliefs { grid-template-columns: 1fr; }
+  .four { grid-template-columns: repeat(2, 1fr); }
+}

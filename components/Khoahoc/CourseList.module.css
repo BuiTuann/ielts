@@ -1,0 +1,12 @@
+.section { padding: 144px 24px 96px; }
+.inner { max-width: 1152px; margin: 0 auto; }
+.inner h1 { font-size: clamp(2.25rem, 5vw, 3.75rem); line-height: 1.25; margin-bottom: 48px; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px 32px; }
+.frame { position: relative; aspect-ratio: 4 / 3; border-radius: 20px; overflow: hidden; margin-bottom: 16px; }
+.frame img { object-fit: cover; }
+.card h2 { font-size: 1.4rem; }
+.card p { color: var(--muted); margin: 6px 0 12px; }
+.card span { color: var(--blue); font-weight: 600; }
+.card:hover span { text-decoration: underline; }
+@media (max-width: 900px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }

@@ -1,0 +1,33 @@
+.hero { min-height: 100svh; display: flex; flex-direction: column; overflow: hidden; background: var(--blue); color: #FFFFFF; padding-top: 80px; }
+.inner { flex: 1; width: 100%; max-width: 1200px; margin: 0 auto; padding: 56px 24px 72px; display: grid; grid-template-columns: 1fr 1.1fr; gap: 56px; align-items: center; }
+
+.title { font-size: clamp(2.5rem, 5.5vw, 4.75rem); font-weight: 800; line-height: 1.25; }
+.title span { display: block; color: var(--yellow); }
+.text { max-width: 44ch; margin-top: 20px; font-size: 1.25rem; }
+
+.actions { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 32px; }
+.primary, .secondary { padding: 16px 32px; border-radius: 999px; font-weight: 600; }
+.primary { background: var(--yellow); color: var(--ink); }
+.secondary { border: 2px solid #FFFFFF; }
+.primary:hover, .secondary:hover { text-decoration: underline; }
+
+.collage { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.collage img { display: block; width: 100%; object-fit: cover; border: 6px solid #FFFFFF; border-radius: 24px; }
+.main { grid-column: 1 / -1; aspect-ratio: 16 / 10; rotate: -2deg; }
+.small { aspect-ratio: 4 / 3; }
+.small:nth-of-type(2) { rotate: 2deg; }
+.small:nth-of-type(3) { rotate: -3deg; }
+
+.sticker { position: absolute; padding: 10px 20px; border-radius: 999px; background: var(--yellow); color: var(--ink); font-size: 1.35rem; font-weight: 800; }
+.one { top: -20px; right: -8px; }
+.two { bottom: 30%; left: -20px; }
+
+.ticker { overflow: hidden; background: var(--yellow); color: var(--ink); padding: 16px 0; }
+.track { display: flex; width: max-content; }
+.track span { margin-right: 40px; font-size: 1.35rem; font-weight: 800; white-space: nowrap; }
+
+@media (max-width: 900px) {
+  .inner { grid-template-columns: 1fr; }
+  .one { right: 0; }
+  .two { left: 0; }
+}
